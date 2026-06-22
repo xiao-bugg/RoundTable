@@ -5,6 +5,13 @@ import os
 from typing import List
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
+from docs.schema.schemas import (
+    UUIDStr,
+    DiscussionCreateSchema,
+    ParticipantRole,
+    ParticipantSchema,
+    GuestGenerationRequestSchema
+)
 
 # ----- Deepseek V4 Pro environment key loader -----
 # Backend-only: API key must be loaded from local .env or server environment variables.
