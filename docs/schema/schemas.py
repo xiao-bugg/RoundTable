@@ -4,6 +4,13 @@ from enum import Enum
 from typing import Annotated, List, Optional
 
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr
+from docs.schema.schemas import (
+    UUIDStr,
+    DiscussionCreateSchema,
+    ParticipantRole,
+    ParticipantSchema,
+    GuestGenerationRequestSchema
+)
 
 # ----- Shared type aliases -----
 UUIDStr = Annotated[StrictStr, Field(..., min_length=10, max_length=64, description="标准 UUID 或唯一标识符")]

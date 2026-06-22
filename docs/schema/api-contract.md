@@ -19,4 +19,22 @@
 &#x20; "data": {}
 
 }
+{
+  "discussion_id": "uuid字符串",
+  "participant_id": "uuid字符串",
+  "run_status": "standby/ready/speaking",
+  "thought_snippet": "专家简短思考摘要"
+}
+{
+  "discussion_id": "uuid字符串",
+  "participant_id": "uuid字符串",
+  "name": "嘉宾姓名",
+  "content": "1-2句发言内容",
+  "sentiment": "neutral/positive/negative"
+}
+{
+  "discussion_id": "uuid字符串",
+  "consensus_list": [],
+  "divergence_list": []
+}
 
